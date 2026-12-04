@@ -1851,8 +1851,8 @@ Item {
                     id: pkgbuildClose
                     pal: root.pal
                     text: "❌"
-                    Accessible.name: qsTranslate("rexon", "Close")
-                    ToolTip.text: qsTranslate("rexon", "Close")
+                    Accessible.name: page.statusDismissTooltip
+                    ToolTip.text: page.statusDismissTooltip
                     ToolTip.visible: hovered
                     onClicked: pkgbuildPopup.close()
                 }
@@ -1968,8 +1968,8 @@ Item {
                     id: gnomeErrorClose
                     pal: root.pal
                     text: "❌"
-                    Accessible.name: qsTranslate("rexon", "Close")
-                    ToolTip.text: qsTranslate("rexon", "Close")
+                    Accessible.name: page.statusDismissTooltip
+                    ToolTip.text: page.statusDismissTooltip
                     ToolTip.visible: hovered
                     onClicked: gnomeErrorPopup.close()
                 }
